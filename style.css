@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+}
+
+.main {
+    background-image: url(assets/Images/backgroud\ image.jpg);
+    height: 100vh;
+    background-position: center center;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: max(1660px, 100vw);
+}
+
+.main .box {
+    position: absolute;
+    top: 0;
+    height: 100vh;
+    width: 100vw;
+    opacity: 0.8;
+    background-color: black;
+
+}
+
+.main nav {
+    height: 80px;
+    width: 80vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+}
+
+nav img {
+    height: 40px;
+    position: relative;
+    z-index: 1;
+}
+
+nav button {
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    height: calc(100% - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 10;
+    gap: 24px;
+    padding: 0 30px;
+}
+
+.hero> :first-child {
+    font-size: 56px;
+    font-weight: 900;
+    text-align: center;
+
+}
+
+.hero> :nth-child(2) {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.separation {
+    height: 3px;
+    background-color: rgb(214, 12, 12);
+    position: relative;
+    z-index: 1;
+}
+
+.btn {
+    padding: 3px;
+    font-weight: 400;
+    color: white;
+    background-color: rgba(23, 23, 23, 0.3);
+    border-radius: 4px;
+    border-radius: 1px solid rgba(246, 238, 238, 0.5);
+    cursor: pointer;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.main input {
+    padding: 12px 101px 8px 14px;
+    font-weight: 900;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.3);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+nav .btn {
+    margin: 10px;
+    padding: 3px 12px;
+    font-size: 15px;
+}
+
+.page-2-con {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* border: 1px solid white; */
+}
+
+.page-2-fea {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.firsth {
+    color: white;
+    font-size: 21px;
+    padding: 55px 125px 10px 160px;
+    font-weight: 600;
+
+}
+
+.first {
+    transform: scale(0.96);
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    align-items: center;
+    width: 80vw;
+    height: 300px;
+    scroll-behavior: smooth;
+    anchor-name: --first;
+    scroll-snap-type: x mandatory;
+}
+
+.first::-webkit-scrollbar {
+    width: 0;
+    display: none;
+}
+
+.first::scroll-button(right),
+.first::scroll-button(left) {
+    content: '>';
+    background-color: rgba(23, 23, 23, 0.3);
+    font-size: 20px;
+    color: rgba(246, 238, 238, 0.5);
+    height: 80px;
+    width: 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 0px 1px 0px 2px;
+    position: fixed;
+    position-anchor: --first;
+    position-area: right center;
+    translate: calc(-20px);
+}
+
+.first::scroll-button(left) {
+    content: '<';
+    position: fixed;
+    position-anchor: --first;
+    position-area: left center;
+    translate: calc(20px);
+}
+
+.first::scroll-button(right):disabled,
+.first::scroll-button(left):disabled {
+    display: none;
+}
+
+.first .item img {
+    height: 100%;
+    width: auto;
+    border-radius: 10px;
+    margin: 10px;
+    display: block;
+    scroll-snap-align: start;
+}
+
+.first .item:hover {
+    scale: calc(1.05);
+}
+
+.first .item {
+    align-items: center;
+    transition: all 0.2s ease-out;
+}
+
+.first .item div {
+    position: absolute;
+    color: black;
+    bottom: 0;
+    font-size: 100px;
+    font-weight: 900;
+    -webkit-text-stroke: 1px white;
+
+}
+
+.second {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    width: 80vw;
+    height: 280px;
+    transform: scale(1);
+    /* border: 1px solid white; */
+}
+
+.second .feature {
+    height: 98%;
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: white;
+    display: flex;
+    background-image: linear-gradient(135deg, #192144, #210E18);
+    flex-direction: column;
+    position: relative;
+}
+
+.second .feature> :nth-child(1) {
+    font-size: 23px;
+    font-weight: 600;
+    padding: 25px 0px 25px 12px;
+    align-items: center;
+}
+
+.second .feature> :nth-child(2) {
+    font-size: 16px;
+    color: rgba(245, 237, 237, 0.5);
+    padding: 0px 0px 25px 12px;
+    font-weight: 400;
+}
+
+.second .feature div {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+}
+
+.faq {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.faqbox:hover {
+
+    background-color: #2d2d2d;
+}
+
+.faqbox {
+    transition: all 0.2s ease-out;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #141414;
+    color: white;
+    height: 76px;
+    width: 78vw;
+    font-size: 22px;
+    padding: 5px 20px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+footer {
+    max-width: 80vw;
+    margin: 0px 10vw;
+    color: #b3b3b3;
+   padding: 36px;
+}
+
+.footer-item{
+    display: flex;
+    flex-direction: column;
+      padding: 10px 40px;
+}
+.footer a{
+    color: #b3b3b3;
+    /* text-decoration: none; */
+    font-size: 14px;
+    padding: 8px;
+}
+.footer {
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: #b3b3b3;
+      padding: 30px;
+}
+
+footer .Questions{
+    /* margin: 14px; */
+    padding: 7px 34px;
+    font-size: 16px;
+}
+.hero2 {
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 10;
+    gap: 24px;
+    padding: 0 30px;
+}
+.hero .last{
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+}
